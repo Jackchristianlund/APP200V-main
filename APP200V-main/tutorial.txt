@@ -1,0 +1,32 @@
+1- go to your computer terminal and type: “npm create vite@latest”
+write a project name (I used user-authentication-supabase)
+chose “react”
+chose “javascript
+
+2- run the command that the terminal gives you 
+(should be something like: 
+“cd user-authentication-supabase
+npm install
+npm run dev “)
+
+and close terminal 
+
+3- open the project with visual studio code 
+
+
+4- open vscode terminal and type “ npm install @supabase/supabase-js”
+
+5- open vscode terminal and type “npm i react-router-dom”
+
+6a- create a folder inside “src” called “pages” 
+
+6b- copy and paste the files (Homepage.jsx, index.js, Login.jsx, SignUp.jsx) from GitHub inside the “pages” folder
+
+7- delete all the code (but not the file) from “App.css” and “index.css” from “src” folder 
+
+8- put the code from GitHub inside the files named “App.jsx” and “client.js” and “main.jsx” (if the files dont exist just create them in the "src" folder
+
+9- open vscode terminal and type “ npm run dev”
+
+10- go to the link and it should work
+

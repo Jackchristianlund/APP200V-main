@@ -1,0 +1,769 @@
+/* General Styles */
+/* Set the font family to Arial with sans-serif as a fallback */
+body {
+    font-family: Arial, sans-serif;
+    /* Remove default margin */
+    margin: 0;
+    /* Remove default padding */
+    padding: 0;
+    /* Set background image with URL */
+    background-image: url('https://images.pexels.com/photos/7130469/pexels-photo-7130469.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2');
+    /* Ensure background image covers entire background */
+    background-size: cover;
+    /* Prevent background image from repeating */
+    background-repeat: no-repeat;
+    /* Blend background image with the background color */
+    background-blend-mode: multiply;
+}
+
+/* Profile Container */
+/* Style for the profile container */
+.profile-container {
+    /* Center the profile container horizontally */
+    display: flex;
+    justify-content: center;
+    /* Add vertical margin */
+    margin: 50px auto;
+    /* Set maximum width */
+    max-width: 1000px;
+}
+
+/* Style for individual profiles */
+.profile {
+    /* Use flexbox for layout */
+    display: flex;
+    /* Set background color with transparency */
+    background-color: rgba(255, 255, 255, 0.8);
+    /* Round the corners */
+    border-radius: 10px;
+    /* Add shadow for depth */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    /* Add padding inside the profile */
+    padding: 20px;
+    /* Add margin outside the profile */
+    margin: 10px;
+    /* Allow profile to take full width */
+    width: 100%;
+    /* Include padding and border in element's total width and height */
+    box-sizing: border-box;
+    /* Center items vertically */
+    align-items: center;
+    /* Position relative to enable absolute positioning of child elements */
+    position: relative;
+}
+
+/* Style for profile heading */
+.profile h2 {
+    /* Center the text */
+    text-align: center;
+    /* Remove default margin */
+    margin: 0;
+}
+
+/* Style for the profile picture container */
+.profile-picture {
+    /* Add right margin */
+    margin-right: 20px;
+}
+
+/* Style for the profile picture image */
+.profile-picture img {
+    /* Set fixed width */
+    width: 150px;
+    /* Set fixed height */
+    height: 150px;
+    /* Round the corners */
+    border-radius: 10px;
+    /* Add white border around the image */
+    border: 5px solid #fff;
+    /* Add shadow for depth */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Style for profile details section */
+.profile-details {
+    /* Allow to grow and fill remaining space */
+    flex-grow: 1;
+}
+
+/* Style for paragraphs in profile details */
+.profile-details p {
+    /* Set vertical margin */
+    margin: 5px 0;
+}
+
+/* Style for edit button */
+.edit-button {
+    /* Position button absolutely */
+    position: absolute;
+    /* Position from top */
+    top: 20px;
+    /* Position from right */
+    right: 20px;
+    /* Add padding inside the button */
+    padding: 10px 20px;
+    /* Set font size */
+    font-size: 16px;
+    /* Set background color */
+    background-color: #3498db;
+    /* Set text color */
+    color: #fff;
+    /* Remove default border */
+    border: none;
+    /* Round the corners */
+    border-radius: 5px;
+    /* Change cursor to pointer */
+    cursor: pointer;
+}
+
+/* Hover effect for edit button */
+.edit-button:hover {
+    /* Change background color on hover */
+    background-color: #2980b9;
+}
+
+/* Profile Modal */
+/* Style for modal */
+.modal {
+    /* Use flexbox for layout */
+    display: flex;
+    /* Center content horizontally */
+    justify-content: center;
+    /* Center content vertically */
+    align-items: center;
+    /* Fix position to viewport */
+    position: fixed;
+    /* Position from top */
+    top: 0;
+    /* Position from left */
+    left: 0;
+    /* Set full width */
+    width: 100%;
+    /* Set full height */
+    height: 100%;
+    /* Set semi-transparent background */
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Ensure it appears above other elements */
+    z-index: 1000;
+}
+
+/* Style for modal content */
+.modal-content {
+    /* Set white background */
+    background-color: #fff;
+    /* Add padding inside */
+    padding: 20px;
+    /* Round the corners */
+    border-radius: 10px;
+    /* Set maximum width */
+    max-width: 500px;
+    /* Set relative width */
+    width: 90%;
+    /* Add shadow for depth */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    /* Center text */
+    text-align: center;
+}
+
+/* Style for modal content heading */
+.modal-content h2 {
+    /* Add bottom margin */
+    margin-bottom: 20px;
+}
+
+/* Style for labels in modal */
+.modal-content label {
+    /* Display block element */
+    display: block;
+    /* Add top margin */
+    margin-top: 10px;
+    /* Align text to the left */
+    text-align: left;
+}
+
+/* Style for inputs in modal */
+.modal-content input {
+    /* Set full width */
+    width: 100%;
+    /* Add padding inside */
+    padding: 10px;
+    /* Add top margin */
+    margin-top: 5px;
+    /* Set border color */
+    border: 1px solid #ccc;
+    /* Round the corners */
+    border-radius: 5px;
+    /* Include padding and border in element's total width and height */
+    box-sizing: border-box;
+}
+
+/* Style for buttons in modal */
+.modal-content button {
+    /* Add top margin */
+    margin-top: 20px;
+}
+
+/* Buttons */
+/* Style for buttons container */
+.buttons {
+    /* Fix position to viewport */
+    position: fixed;
+    /* Position from top */
+    top: 20px;
+    /* Position from right */
+    right: 20px;
+    /* Use flexbox for layout */
+    display: flex;
+    /* Add space between buttons */
+    gap: 10px;
+}
+
+/* Style for buttons */
+.buttons button {
+    /* Add left margin */
+    margin-left: 10px;
+    /* Add padding inside */
+    padding: 10px 20px;
+    /* Set font size */
+    font-size: 16px;
+    /* Set background color */
+    background-color: #3498db;
+    /* Set text color */
+    color: #fff;
+    /* Remove default border */
+    border: none;
+    /* Round the corners */
+    border-radius: 5px;
+    /* Change cursor to pointer */
+    cursor: pointer;
+}
+
+/* Hover effect for buttons */
+.buttons button:hover {
+    /* Change background color on hover */
+    background-color: #2980b9;
+}
+
+/* Style for icons in buttons */
+.buttons button i {
+    /* Add right margin */
+    margin-right: 5px;
+}
+
+/* Scrollbox */
+/* Style for scrollbox */
+.scrollbox {
+    /* Set maximum height */
+    max-height: 400px;
+    /* Enable vertical scrolling */
+    overflow-y: auto;
+    /* Set text direction to right-to-left */
+    direction: rtl;
+    /* Add black border */
+    border: 1px solid black;
+    /* Add padding inside */
+    padding: 5px;
+    /* Set maximum width with calculation */
+    max-width: calc(36vw - 5px);
+}
+
+/* Style for unordered list inside scrollbox */
+.scrollbox ul {
+    /* Set text direction to left-to-right */
+    direction: ltr;
+}
+
+/* Conversation */
+/* Style for left box */
+.left-box,
+/* Style for right box */
+.right-box {
+    /* Set background color */
+    background-color: #f0f0f0;
+    /* Round the corners */
+    border-radius: 8px;
+    /* Add padding inside */
+    padding: 10px;
+    /* Set fixed width */
+    width: 45%;
+}
+
+/* Style for conversation container */
+.conversation {
+    /* Use flexbox for layout */
+    display: flex;
+    /* Align content to the right */
+    justify-content: right;
+    /* Set full width */
+    width: 100%;
+    /* Add top margin */
+    margin-top: 20px;
+}
+
+/* Table */
+/* Style for table header */
+.table-header {
+    /* Add black border */
+    border: 2px solid black;
+}
+
+/* Style for table cells */
+table tbody tr td {
+    /* Add black border */
+    border: 2px solid black;
+}
+
+/* Chat Container */
+/* Style for chat container */
+.chat-container {
+    /* Use flexbox for layout */
+    display: flex;
+    /* Align items to the center */
+    flex-direction: column;
+    align-items: center;
+    /* Center content vertically */
+    justify-content: center;
+    /* Set full viewport height */
+    height: 100vh;
+}
+
+/* Style for chat content */
+.chat-content {
+    /* Use flexbox for layout */
+    display: flex;
+    /* Set relative width */
+    width: 80%;
+    /* Set maximum width */
+    max-width: 1200px;
+}
+
+/* Style for students list */
+.students-list {
+    /* Set fixed width */
+    width: 25%;
+    /* Set background color with transparency */
+    background-color: rgba(255, 255, 255, 0.8);
+    /* Round the corners */
+    border-radius: 10px;
+    /* Add shadow for depth */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    /* Add right margin */
+    margin-right: 20px;
+    /* Add padding inside */
+    padding: 20px;
+}
+
+/* Style for unordered list inside students list */
+.students-list ul {
+    /* Remove default list style */
+    list-style-type: none;
+    /* Remove default padding */
+    padding: 0;
+}
+
+/* Style for list items inside students list */
+.students-list li {
+    /* Add padding inside */
+    padding: 10px;
+    /* Add bottom margin */
+    margin-bottom: 5px;
+    /* Change cursor to pointer */
+    cursor: pointer;
+    /* Round the corners */
+    border-radius: 5px;
+}
+
+/* Hover effect for list items */
+.students-list li:hover {
+    /* Change background color on hover */
+    background-color: rgba(0, 123, 255, 0.1);
+}
+
+/* Style for chat box */
+.chat-box {
+    /* Set fixed width */
+    width: 75%;
+    /* Set background color with transparency */
+    background-color: rgba(255, 255, 255, 0.8);
+    /* Round the corners */
+    border-radius: 10px;
+    /* Add shadow for depth */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    /* Add padding inside */
+    padding: 20px;
+    /* Use flexbox for layout */
+    display: flex;
+    /* Align items in column */
+    flex-direction: column;
+}
+
+/* Style for messages container */
+.messages {
+    /* Allow to grow and fill remaining space */
+    flex-grow: 1;
+    /* Enable vertical scrolling */
+    overflow-y: auto;
+    /* Add bottom margin */
+    margin-bottom: 20px;
+    /* Set maximum height for messages box */
+    max-height: 400px;
+}
+
+/* Style for new message container */
+.new-message {
+    /* Use flexbox for layout */
+    display: flex;
+    /* Align items to the center */
+    align-items: center;
+}
+
+/* Style for input in new message container */
+.new-message input {
+    /* Allow to grow and fill remaining space */
+    flex-grow: 1;
+    /* Add padding inside */
+    padding: 10px;
+    /* Set border color */
+    border: 1px solid #ccc;
+    /* Round the corners */
+    border-radius: 5px;
+}
+
+/* Style for button in new message container */
+.new-message button {
+    /* Add padding inside */
+    padding: 10px 20px;
+    /* Add left margin */
+    margin-left: 10px;
+    /* Set background color */
+    background-color: #007bff;
+    /* Set text color */
+    color: #fff;
+    /* Remove default border */
+    border: none;
+    /* Round the corners */
+    border-radius: 5px;
+    /* Change cursor to pointer */
+    cursor: pointer;
+}
+
+/* Hover effect for new message button */
+.new-message button:hover {
+    /* Change background color on hover */
+    background-color: #0056b3;
+}
+
+/* Style for individual messages */
+.message {
+    /* Add padding inside */
+    padding: 10px;
+    /* Add bottom margin */
+    margin-bottom: 10px;
+    /* Round the corners */
+    border-radius: 5px;
+    /* Set maximum width */
+    max-width: 60%;
+}
+
+/* Style for sent messages */
+.sent {
+    /* Set background color */
+    background-color: #dcf8c6;
+    /* Align to the right */
+    align-self: flex-end;
+    /* Align text to the right */
+    text-align: right;
+}
+
+/* Style for received messages */
+.received {
+    /* Set background color */
+    background-color: #fff;
+    /* Add border color */
+    border: 1px solid #ccc;
+    /* Align to the left */
+    align-self: flex-start;
+    /* Align text to the left */
+    text-align: left;
+}
+
+/* Login Container */
+/* Style for container */
+.container {
+    /* Set maximum width */
+    max-width: 400px;
+    /* Center container with margin */
+    margin: 100px auto;
+    /* Set background color with transparency */
+    background-color: rgba(255, 255, 255, 0.9);
+    /* Add padding inside */
+    padding: 30px;
+    /* Round the corners */
+    border-radius: 10px;
+    /* Add shadow for depth */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    /* Center text */
+    text-align: center;
+}
+
+/* Style for container heading */
+.container h2 {
+    /* Add bottom margin */
+    margin-bottom: 20px;
+    /* Set font size */
+    font-size: 24px;
+}
+
+/* Style for form inside container */
+.container form {
+    /* Use flexbox for layout */
+    display: flex;
+    /* Align items in column */
+    flex-direction: column;
+    /* Add gap between items */
+    gap: 15px;
+}
+
+/* Style for text inputs inside container */
+.container input[type="text"],
+/* Style for email inputs inside container */
+.container input[type="email"],
+/* Style for password inputs inside container */
+.container input[type="password"] {
+    /* Set full width */
+    width: 100%;
+    /* Add padding inside */
+    padding: 10px;
+    /* Set border color */
+    border: 1px solid #ccc;
+    /* Round the corners */
+    border-radius: 5px;
+    /* Include padding and border in element's total width and height */
+    box-sizing: border-box;
+    /* Set font size */
+    font-size: 16px;
+}
+
+/* Style for button inside container */
+.container button {
+    /* Set background color */
+    background-color: #3498db;
+    /* Set text color */
+    color: #fff;
+    /* Change cursor to pointer */
+    cursor: pointer;
+    /* Remove default border */
+    border: none;
+}
+
+/* Hover effect for button inside container */
+.container button:hover {
+    /* Change background color on hover */
+    background-color: #2980b9;
+}
+
+/* Style for form message */
+.form-message {
+    /* Add top margin */
+    margin-top: 10px;
+    /* Set text color */
+    color: red;
+}
+
+/* Style for links inside form message */
+.form-message a {
+    /* Set link color */
+    color: #3498db;
+    /* Remove default underline */
+    text-decoration: none;
+}
+
+/* Hover effect for links inside form message */
+.form-message a:hover {
+    /* Add underline on hover */
+    text-decoration: underline;
+}
+
+/* Navigation buttons */
+/* Duplicate class, ensure this section is consistent with above */
+/* Position buttons container */
+.buttons {
+    /* Fix position to viewport */
+    position: fixed;
+    /* Position from top */
+    top: 20px;
+    /* Position from right */
+    right: 20px;
+    /* Use flexbox for layout */
+    display: flex;
+    /* Add space between buttons */
+    gap: 10px;
+}
+
+/* Style for table */
+/* Ensure table takes most of the width */
+table {
+    width: 90%;
+    /* Center table with margin */
+    margin: 25px auto;
+    /* Collapse table borders */
+    border-collapse: collapse;
+    /* Set background color with transparency */
+    background-color: rgba(255, 255, 255, 0.9);
+    /* Round the corners */
+    border-radius: 10px;
+    /* Prevent overflow */
+    overflow: hidden;
+    /* Add shadow for depth */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Style for table header */
+thead {
+    /* Set background color */
+    background-color: #3498db;
+    /* Set text color */
+    color: #fff;
+}
+
+/* Style for table header and cells */
+th, td {
+    /* Add padding inside */
+    padding: 15px;
+    /* Align text to the left */
+    text-align: left;
+    /* Add bottom border */
+    border-bottom: 1px solid #ddd;
+}
+
+/* Hover effect for table rows */
+tr:hover {
+    /* Change background color on hover */
+    background-color: #3498db;
+}
+
+/* Ensure table headers stay fixed at top */
+th {
+    position: sticky;
+    top: 0;
+}
+
+/* Style for action buttons */
+.actions button {
+    /* Add padding inside */
+    padding: 5px 10px;
+    /* Set font size */
+    font-size: 14px;
+}
+
+/* Modal styles */
+/* Duplicate modal class, ensure this section is consistent with above */
+/* Style for modal */
+.modal {
+    /* Use flexbox for layout */
+    display: flex;
+    /* Center content horizontally */
+    justify-content: center;
+    /* Center content vertically */
+    align-items: center;
+    /* Fix position to viewport */
+    position: fixed;
+    /* Position from top */
+    top: 0;
+    /* Position from left */
+    left: 0;
+    /* Set full width */
+    width: 100%;
+    /* Set full height */
+    height: 100%;
+    /* Set semi-transparent background */
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Ensure it appears above other elements */
+    z-index: 1000;
+}
+
+/* Duplicate modal-content class, ensure this section is consistent with above */
+/* Style for modal content */
+.modal-content {
+    /* Set white background */
+    background-color: #fff;
+    /* Add padding inside */
+    padding: 20px;
+    /* Round the corners */
+    border-radius: 10px;
+    /* Set maximum width */
+    max-width: 500px;
+    /* Set 90% width for small screens */
+    width: 90%;
+    /* Add shadow for depth */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    /* Center text */
+    text-align: center;
+}
+
+/* Style for modal heading */
+.modal-content h2 {
+    /* Add bottom margin */
+    margin-bottom: 20px;
+}
+
+/* Style for modal labels */
+.modal-content label {
+    /* Display as block */
+    display: block;
+    /* Add top margin */
+    margin-top: 10px;
+    /* Align text to the left */
+    text-align: left;
+}
+
+/* Style for modal inputs */
+.modal-content input {
+    /* Set full width */
+    width: 100%;
+    /* Add padding inside */
+    padding: 10px;
+    /* Add top margin */
+    margin-top: 5px;
+    /* Set border color */
+    border: 1px solid #ccc;
+    /* Round the corners */
+    border-radius: 5px;
+    /* Include padding and border in element's total width and height */
+    box-sizing: border-box;
+}
+
+/* Style for modal buttons */
+.modal-content button {
+    /* Add top margin */
+    margin-top: 20px;
+}
+
+/* Responsive styles */
+/* Style for small screens */
+@media (max-width: 600px) {
+    /* Adjust buttons layout */
+    .buttons {
+        /* Stack buttons vertically */
+        flex-direction: column;
+        /* Adjust position from top */
+        top: 10px;
+        /* Adjust position from right */
+        right: 10px;
+    }
+
+    /* Adjust table width */
+    table {
+        width: 100%;
+    }
+
+    /* Adjust padding for table header and cells */
+    th, td {
+        padding: 10px;
+    }
+
+    /* Adjust modal content width */
+    .modal-content {
+        width: 95%;
+    }
+}
